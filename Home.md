@@ -12,5 +12,5 @@ Welcome to the Util wiki!
 package au.com.mshcraft.util;
 
 Artifacts:
-BukkitLocationConverter
+BukkitLocationConverter, 
 WorldEditLocationConverter
